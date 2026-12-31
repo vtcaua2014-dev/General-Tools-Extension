@@ -82,7 +82,8 @@ function serveStatic(req, res, pathname) {
     "/assets/general-tools-icon.png": "assets/general-tools-icon.png",
     "/assets/favicon.png": "assets/favicon.png",
     "/LICENSE.txt": "LICENSE.txt",
-    "/SECURITY.html": "SECURITY.html"
+    "/SECURITY.html": "SECURITY.html",
+    "/THIRD_PARTY_NOTICES.html": "THIRD_PARTY_NOTICES.html"
   };
   const fileName = map[pathname];
   if (!fileName) return false;
